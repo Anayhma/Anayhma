@@ -48,7 +48,7 @@ transforming ideas into meaningful engineering solutions.
 - Seeking entry-level engineering opportunities
 
 ## Let's Connect
-
+[🌐 Engineering Portfolio](https://stevie-portfolio.vercel.app/)
 [LinkedIn](https://www.linkedin.com/in/stevie-noel/)
 
 ---
